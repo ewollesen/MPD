@@ -203,6 +203,7 @@ static constexpr struct {
 	{ TAG_LOCATION, MPD_TAG_LOCATION },
 #endif
 	{ TAG_MILDRED_SONGID },
+        { TAG_MILDRED_UUID },
 	{ TAG_NUM_OF_ITEM_TYPES, MPD_TAG_COUNT }
 };
 
