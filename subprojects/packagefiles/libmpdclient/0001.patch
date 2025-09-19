@@ -1,0 +1,28 @@
+diff --git c/include/mpd/tag.h i/include/mpd/tag.h
+index b691c01..13184c1 100644
+--- c/include/mpd/tag.h
++++ i/include/mpd/tag.h
+@@ -70,6 +70,9 @@ enum mpd_tag_type
+ 	MPD_TAG_TITLE_SORT,
+ 	MPD_TAG_MUSICBRAINZ_RELEASEGROUPID,
+ 
++        MPD_TAG_MILDRED_SONGID,
++        MPD_TAG_MILDRED_UUID,
++
+ 	/* IMPORTANT: the ordering of tag types above must be
+ 	   retained, or else the libmpdclient ABI breaks */
+ 
+diff --git c/src/tag.c i/src/tag.c
+index ef44dcb..1c73982 100644
+--- c/src/tag.c
++++ i/src/tag.c
+@@ -47,6 +47,9 @@ static const char *const mpd_tag_type_names[MPD_TAG_COUNT] =
+ 	[MPD_TAG_MOOD] = "Mood",
+ 	[MPD_TAG_TITLE_SORT] = "TitleSort",
+ 	[MPD_TAG_MUSICBRAINZ_RELEASEGROUPID] = "MUSICBRAINZ_RELEASEGROUPID",
++
++        [MPD_TAG_MILDRED_SONGID] = "MILDRED_SONGID",
++        [MPD_TAG_MILDRED_UUID] = "MILDRED_UUID",
+ };
+ 
+ const char *

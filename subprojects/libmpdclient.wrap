@@ -1,6 +1,7 @@
 [wrap-git]
 url = https://github.com/MusicPlayerDaemon/libmpdclient
 revision = v2.26
+diff_files = libmpdclient/0001.patch
 
 [provide]
 libmpdclient = libmpdclient_dep
