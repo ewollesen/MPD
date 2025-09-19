@@ -10,4 +10,13 @@ class TagHandler;
 void
 FfmpegScanDictionary(AVDictionary *dict, TagHandler &handler) noexcept;
 
+void
+ScanCommentForMildredSongidTags(const char *comment, TagHandler &handler);
+
+void
+ScanCommentForMildredUUIDTags(const char *comment, TagHandler &handler);
+
+void
+ScanCommentForMildredTags(const char *comment, TagHandler &handler);
+
 #endif
